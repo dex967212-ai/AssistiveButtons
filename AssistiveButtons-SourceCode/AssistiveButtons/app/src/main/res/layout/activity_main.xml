@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0F1A"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔘 Assistive Buttons"
+            android:textSize="24sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="On-screen Power &amp; Volume buttons for Huawei Mate 20 Pro"
+            android:textSize="13sp"
+            android:textColor="#AAAACC"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Step 1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STEP 1 — Allow Overlay Permission"
+            android:textSize="12sp"
+            android:textColor="#4A90D9"
+            android:textAllCaps="true"
+            android:layout_marginBottom="6dp"/>
+
+        <Button
+            android:id="@+id/btnOverlayPerm"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Grant Overlay Permission"
+            android:backgroundTint="#1E1E3A"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Step 2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STEP 2 — Enable Lock Screen (Device Admin)"
+            android:textSize="12sp"
+            android:textColor="#4A90D9"
+            android:textAllCaps="true"
+            android:layout_marginBottom="6dp"/>
+
+        <Button
+            android:id="@+id/btnAdminPerm"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Enable Device Admin (for Lock)"
+            android:backgroundTint="#1E1E3A"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Settings -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STEP 3 — Customize Buttons"
+            android:textSize="12sp"
+            android:textColor="#4A90D9"
+            android:textAllCaps="true"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Transparency (0 = invisible, 255 = solid)"
+            android:textColor="#CCCCCC"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp"/>
+
+        <SeekBar
+            android:id="@+id/seekTransparency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="255"
+            android:progress="220"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Button Size (small ← → large)"
+            android:textColor="#CCCCCC"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp"/>
+
+        <SeekBar
+            android:id="@+id/seekSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="20"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Start / Stop -->
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="▶  START Floating Buttons"
+            android:backgroundTint="#2ECC71"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="■  STOP Floating Buttons"
+            android:backgroundTint="#E74C3C"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: checking..."
+            android:textColor="#AAFFAA"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Instructions -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ℹ️  HOW TO USE:\n\n• Tap Power button → Lock screen\n• Long press Power → Power menu (restart / shut down)\n• Tap ▲ / ▼ → Volume up / down\n• Drag the buttons to move them anywhere\n• Buttons stay on screen in all apps"
+            android:textColor="#AAAAAA"
+            android:textSize="13sp"
+            android:background="#1E1E3A"
+            android:padding="12dp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="30dp"/>
+
+    </LinearLayout>
+</ScrollView>

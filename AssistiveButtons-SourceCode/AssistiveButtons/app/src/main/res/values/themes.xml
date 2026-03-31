@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AssistiveButtons" parent="android:Theme.Material.NoTitleBar">
+        <item name="android:colorPrimary">#4A90D9</item>
+        <item name="android:colorPrimaryDark">#0F0F1A</item>
+        <item name="android:windowBackground">#0F0F1A</item>
+    </style>
+
+    <style name="Theme.AssistiveButtons.Dialog" parent="android:Theme.Material.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+</resources>
